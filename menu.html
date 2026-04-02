@@ -1,0 +1,405 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind-food</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <style>
+      @font-face {
+        font-family: "dans";
+        src: url(/font/DancingScript-Regular.ttf);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="w-full bg-[url(/img/hero-bg.jpg)] bg-cover min-h-[100px]">
+      <div class="max-w-7xl mx-auto px-4">
+        <!-- Navbar -->
+        <div class="flex justify-between items-center pt-7">
+          <h1 class="text-white font-[dans] text-3xl md:text-[35px]">Feane</h1>
+
+          <!-- Menu -->
+          <ul class="md:flex gap-10 text-white uppercase">
+            <li class="hover:text-yellow-500 duration-500">
+              <a href="index.html">Home</a>
+            </li>
+            <li class="hover:text-yellow-500 duration-500">
+              <a href="menu.html">Menu</a>
+            </li>
+            <li class="hover:text-yellow-500 duration-500">
+              <a href="about.html">About</a>
+            </li>
+            <li class="hover:text-yellow-500 duration-500">
+              <a href="book.html">Book table</a>
+            </li>
+          </ul>
+
+          <!-- Right Icons -->
+          <div class="flex items-center gap-4 text-white">
+            <i class="fa-solid fa-user hover:text-yellow-500"></i>
+            <i class="fa-solid fa-shop hover:text-yellow-500"></i>
+            <i class="fa-solid fa-magnifying-glass hover:text-yellow-500"></i>
+
+            <button
+              class="hidden md:block bg-yellow-500 px-5 py-2 rounded-full hover:bg-yellow-600"
+            >
+              Order Online
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- our menu  -->
+
+    <div class="w-full py-16">
+      <div class="max-w-7xl mx-auto px-4">
+        <h1 class="font-[dans] text-3xl md:text-4xl text-center mb-12">
+          Our Menu
+        </h1>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Card 1 -->
+          <div class="bg-[#212529] rounded-[20px] overflow-hidden">
+            <div class="bg-pink-50 rounded-bl-[40px] pt-10 pb-8 h-[220px]">
+              <img
+                src="/img/menu1.png"
+                class="w-[150px] mx-auto hover:scale-110 duration-500"
+              />
+            </div>
+
+            <div class="p-5">
+              <h2 class="text-white text-[20px] font-bold">Delicious Pizza</h2>
+              <p class="text-white mt-2 text-sm">
+                Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                velit.
+              </p>
+
+              <div class="flex justify-between items-center mt-5">
+                <h3 class="text-white font-bold">$20</h3>
+                <div
+                  class="h-10 w-10 rounded-full bg-yellow-500 flex items-center justify-center"
+                >
+                  <i class="fa-solid fa-shop text-white"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-[#212529] rounded-[20px] overflow-hidden">
+            <div class="bg-pink-50 rounded-bl-[40px] pt-10 pb-8 h-[220px]">
+              <img
+                src="/img/menu2.png"
+                class="w-[150px] mx-auto hover:scale-110 duration-500"
+              />
+            </div>
+
+            <div class="p-5">
+              <h2 class="text-white text-[20px] font-bold">Delicious Burger</h2>
+              <p class="text-white mt-2 text-sm">
+                Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                velit.
+              </p>
+
+              <div class="flex justify-between items-center mt-5">
+                <h3 class="text-white font-bold">$20</h3>
+                <div
+                  class="h-10 w-10 rounded-full bg-yellow-500 flex items-center justify-center"
+                >
+                  <i class="fa-solid fa-shop text-white"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-[#212529] rounded-[20px] overflow-hidden">
+            <div class="bg-pink-50 rounded-bl-[40px] pt-10 pb-8 h-[220px]">
+              <img
+                src="/img/menu3.png"
+                class="w-[150px] mx-auto hover:scale-110 duration-500"
+              />
+            </div>
+
+            <div class="p-5">
+              <h2 class="text-white text-[20px] font-bold">Delicious Pizza</h2>
+              <p class="text-white mt-2 text-sm">
+                Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                velit.
+              </p>
+
+              <div class="flex justify-between items-center mt-5">
+                <h3 class="text-white font-bold">$20</h3>
+                <div
+                  class="h-10 w-10 rounded-full bg-yellow-500 flex items-center justify-center"
+                >
+                  <i class="fa-solid fa-shop text-white"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bg-[#212529] rounded-[20px] overflow-hidden">
+            <div class="bg-pink-50 rounded-bl-[40px] pt-10 pb-8 h-[220px]">
+              <img
+                src="/img/menu4.png"
+                class="w-[150px] mx-auto hover:scale-110 duration-500"
+              />
+            </div>
+
+            <div class="p-5">
+              <h2 class="text-white text-[20px] font-bold">Delicious Pasta</h2>
+              <p class="text-white mt-2 text-sm">
+                Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                velit.
+              </p>
+
+              <div class="flex justify-between items-center mt-5">
+                <h3 class="text-white font-bold">$20</h3>
+                <div
+                  class="h-10 w-10 rounded-full bg-yellow-500 flex items-center justify-center"
+                >
+                  <i class="fa-solid fa-shop text-white"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="bg-[#212529] rounded-[20px] overflow-hidden">
+            <div class="bg-pink-50 rounded-bl-[40px] pt-10 pb-8 h-[220px]">
+              <img
+                src="/img/menu5.png"
+                class="w-[150px] mx-auto hover:scale-110 duration-500"
+              />
+            </div>
+
+            <div class="p-5">
+              <h2 class="text-white text-[20px] font-bold">Delicious Fries</h2>
+              <p class="text-white mt-2 text-sm">
+                Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                velit.
+              </p>
+
+              <div class="flex justify-between items-center mt-5">
+                <h3 class="text-white font-bold">$20</h3>
+                <div
+                  class="h-10 w-10 rounded-full bg-yellow-500 flex items-center justify-center"
+                >
+                  <i class="fa-solid fa-shop text-white"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="bg-[#212529] rounded-[20px] overflow-hidden">
+            <div class="bg-pink-50 rounded-bl-[40px] pt-10 pb-8 h-[220px]">
+              <img
+                src="/img/menu6.png"
+                class="w-[150px] mx-auto hover:scale-110 duration-500"
+              />
+            </div>
+
+            <div class="p-5">
+              <h2 class="text-white text-[20px] font-bold">Delicious Pizza</h2>
+              <p class="text-white mt-2 text-sm">
+                Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                velit.
+              </p>
+
+              <div class="flex justify-between items-center mt-5">
+                <h3 class="text-white font-bold">$20</h3>
+                <div
+                  class="h-10 w-10 rounded-full bg-yellow-500 flex items-center justify-center"
+                >
+                  <i class="fa-solid fa-shop text-white"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="bg-[#212529] rounded-[20px] overflow-hidden">
+            <div class="bg-pink-50 rounded-bl-[40px] pt-10 pb-8 h-[220px]">
+              <img
+                src="/img/menu7.png"
+                class="w-[150px] mx-auto hover:scale-110 duration-500"
+              />
+            </div>
+
+            <div class="p-5">
+              <h2 class="text-white text-[20px] font-bold">Delicious Burger</h2>
+              <p class="text-white mt-2 text-sm">
+                Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                velit.
+              </p>
+
+              <div class="flex justify-between items-center mt-5">
+                <h3 class="text-white font-bold">$20</h3>
+                <div
+                  class="h-10 w-10 rounded-full bg-yellow-500 flex items-center justify-center"
+                >
+                  <i class="fa-solid fa-shop text-white"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 8 -->
+          <div class="bg-[#212529] rounded-[20px] overflow-hidden">
+            <div class="bg-pink-50 rounded-bl-[40px] pt-10 pb-8 h-[220px]">
+              <img
+                src="/img/menu8.png"
+                class="w-[150px] mx-auto hover:scale-110 duration-500"
+              />
+            </div>
+
+            <div class="p-5">
+              <h2 class="text-white text-[20px] font-bold">Delicious Burger</h2>
+              <p class="text-white mt-2 text-sm">
+                Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                velit.
+              </p>
+
+              <div class="flex justify-between items-center mt-5">
+                <h3 class="text-white font-bold">$20</h3>
+                <div
+                  class="h-10 w-10 rounded-full bg-yellow-500 flex items-center justify-center"
+                >
+                  <i class="fa-solid fa-shop text-white"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 9 -->
+          <div class="bg-[#212529] rounded-[20px] overflow-hidden">
+            <div class="bg-pink-50 rounded-bl-[40px] pt-10 pb-8 h-[220px]">
+              <img
+                src="/img/menu9.png"
+                class="w-[150px] mx-auto hover:scale-110 duration-500"
+              />
+            </div>
+
+            <div class="p-5">
+              <h2 class="text-white text-[20px] font-bold">Delicious Pasta</h2>
+              <p class="text-white mt-2 text-sm">
+                Veniam debitis quaerat officiis quasi cupiditate quo, quisquam
+                velit.
+              </p>
+
+              <div class="flex justify-between items-center mt-5">
+                <h3 class="text-white font-bold">$20</h3>
+                <div
+                  class="h-10 w-10 rounded-full bg-yellow-500 flex items-center justify-center"
+                >
+                  <i class="fa-solid fa-shop text-white"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex justify-center mt-10">
+          <button
+            class="bg-yellow-500 text-white px-6 py-2 rounded-full hover:bg-yellow-600 duration-500"
+          >
+            View More
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- footer  -->
+
+    <footer class="w-full bg-[#222831] text-white py-16 px-4">
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 text-center"
+      >
+        <!-- Contact -->
+        <div>
+          <h2 class="font-[dans] text-3xl md:text-[35px] mb-6">Contact Us</h2>
+
+          <p class="flex items-center justify-center gap-2 mb-3">
+            <i class="fa-solid fa-location-dot"></i> Location
+          </p>
+
+          <p class="flex items-center justify-center gap-2 mb-3">
+            <i class="fa-solid fa-phone"></i> Call +01 1234567890
+          </p>
+
+          <p class="flex items-center justify-center gap-2">
+            <i class="fa-solid fa-envelope"></i> demo@gmail.com
+          </p>
+        </div>
+
+        <!-- Logo + About -->
+        <div>
+          <h2 class="font-[dans] text-4xl mb-4">Feane</h2>
+
+          <p class="text-gray-300 mb-6 text-sm md:text-base">
+            Necessary, making this the first true generator on the Internet. It
+            uses a dictionary of over 200 Latin words, combined with.
+          </p>
+
+          <div class="flex justify-center gap-3 text-lg">
+            <div
+              class="h-8 w-8 rounded-full bg-white text-gray-900 flex items-center justify-center hover:text-yellow-500 duration-300"
+            >
+              <i class="fa-brands fa-facebook-f"></i>
+            </div>
+
+            <div
+              class="h-8 w-8 rounded-full bg-white text-gray-900 flex items-center justify-center hover:text-yellow-500 duration-300"
+            >
+              <i class="fa-brands fa-twitter"></i>
+            </div>
+
+            <div
+              class="h-8 w-8 rounded-full bg-white text-gray-900 flex items-center justify-center hover:text-yellow-500 duration-300"
+            >
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+
+            <div
+              class="h-8 w-8 rounded-full bg-white text-gray-900 flex items-center justify-center hover:text-yellow-500 duration-300"
+            >
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+
+            <div
+              class="h-8 w-8 rounded-full bg-white text-gray-900 flex items-center justify-center hover:text-yellow-500 duration-300"
+            >
+              <i class="fa-brands fa-pinterest"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Opening Hours -->
+        <div>
+          <h2 class="font-[dans] text-3xl md:text-[35px] mb-6">
+            Opening Hours
+          </h2>
+
+          <p class="mb-2">Everyday</p>
+          <p>10.00 Am - 10.00 Pm</p>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="text-center mt-12 text-gray-400 text-sm md:text-base">
+        <p>© 2025 All Rights Reserved By Free Html Templates</p>
+        <p class="mt-2">Distributed By ThemeWagon</p>
+      </div>
+    </footer>
+  </body>
+</html>

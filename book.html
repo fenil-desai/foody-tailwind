@@ -1,0 +1,208 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind-food</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <style>
+      @font-face {
+        font-family: "dans";
+        src: url(/font/DancingScript-Regular.ttf);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="w-full bg-[url(/img/hero-bg.jpg)] bg-cover min-h-[100px]">
+      <div class="max-w-7xl mx-auto px-4">
+        <!-- Navbar -->
+        <div class="flex justify-between items-center pt-7">
+          <h1 class="text-white font-[dans] text-3xl md:text-[35px]">Feane</h1>
+
+          <!-- Menu -->
+          <ul class="md:flex gap-10 text-white uppercase">
+            <li class="hover:text-yellow-500 duration-500">
+              <a href="index.html">Home</a>
+            </li>
+            <li class="hover:text-yellow-500 duration-500">
+              <a href="menu.html">Menu</a>
+            </li>
+            <li class="hover:text-yellow-500 duration-500">
+              <a href="about.html">About</a>
+            </li>
+            <li class="hover:text-yellow-500 duration-500">
+              <a href="book.html">Book table</a>
+            </li>
+          </ul>
+
+          <!-- Right Icons -->
+          <div class="flex items-center gap-4 text-white">
+            <i class="fa-solid fa-user hover:text-yellow-500"></i>
+            <i class="fa-solid fa-shop hover:text-yellow-500"></i>
+            <i class="fa-solid fa-magnifying-glass hover:text-yellow-500"></i>
+
+            <button
+              class="hidden md:block bg-yellow-500 px-5 py-2 rounded-full hover:bg-yellow-600"
+            >
+              Order Online
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- book tabel  -->
+
+    <div class="w-full py-16">
+      <div class="max-w-7xl mx-auto px-4">
+        <h1 class="text-3xl md:text-4xl font-bold mb-8 font-[dans]">
+          Book A Table
+        </h1>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+          <!-- Form -->
+          <form class="space-y-6">
+            <input
+              type="text"
+              placeholder="Your Name"
+              class="w-full border rounded-lg p-4 text-lg outline-none focus:ring-2 focus:ring-black"
+            />
+
+            <input
+              type="text"
+              placeholder="Phone Number"
+              class="w-full border rounded-lg p-4 text-lg outline-none focus:ring-2 focus:ring-black"
+            />
+
+            <input
+              type="email"
+              placeholder="Your Email"
+              class="w-full border rounded-lg p-4 text-lg outline-none focus:ring-2 focus:ring-black"
+            />
+
+            <select
+              class="w-full border rounded-lg p-4 text-lg outline-none focus:ring-2 focus:ring-black"
+            >
+              <option>How many persons?</option>
+              <option>1</option>
+              <option>2</option>
+              <option>3</option>
+              <option>4</option>
+              <option>5</option>
+            </select>
+
+            <input
+              type="date"
+              class="w-full border rounded-lg p-4 text-lg outline-none focus:ring-2 focus:ring-black"
+            />
+
+            <button
+              class="bg-yellow-500 text-white px-6 py-2 rounded-full uppercase font-bold hover:bg-yellow-600 duration-300"
+            >
+              Book Now
+            </button>
+          </form>
+
+          <!-- Map -->
+          <div class="w-full h-[350px] md:h-[450px]">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29756.60416370842!2d72.83764515874614!3d21.209015051061566!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04f02397941bd%3A0xf103a23101102563!2sVarachha%2C%20Surat%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1763651133313!5m2!1sen!2sin"
+              class="w-full h-full rounded-lg border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- footer section  -->
+
+    <footer class="w-full bg-[#222831] text-white py-16 px-4">
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10 text-center"
+      >
+        <!-- Contact -->
+        <div>
+          <h2 class="font-[dans] text-3xl md:text-[35px] mb-6">Contact Us</h2>
+
+          <p class="flex items-center justify-center gap-2 mb-3">
+            <i class="fa-solid fa-location-dot"></i> Location
+          </p>
+
+          <p class="flex items-center justify-center gap-2 mb-3">
+            <i class="fa-solid fa-phone"></i> Call +01 1234567890
+          </p>
+
+          <p class="flex items-center justify-center gap-2">
+            <i class="fa-solid fa-envelope"></i> demo@gmail.com
+          </p>
+        </div>
+
+        <!-- Logo + About -->
+        <div>
+          <h2 class="font-[dans] text-4xl mb-4">Feane</h2>
+
+          <p class="text-gray-300 mb-6 text-sm md:text-base">
+            Necessary, making this the first true generator on the Internet. It
+            uses a dictionary of over 200 Latin words, combined with.
+          </p>
+
+          <div class="flex justify-center gap-3 text-lg">
+            <div
+              class="h-8 w-8 rounded-full bg-white text-gray-900 flex items-center justify-center hover:text-yellow-500 duration-300"
+            >
+              <i class="fa-brands fa-facebook-f"></i>
+            </div>
+
+            <div
+              class="h-8 w-8 rounded-full bg-white text-gray-900 flex items-center justify-center hover:text-yellow-500 duration-300"
+            >
+              <i class="fa-brands fa-twitter"></i>
+            </div>
+
+            <div
+              class="h-8 w-8 rounded-full bg-white text-gray-900 flex items-center justify-center hover:text-yellow-500 duration-300"
+            >
+              <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+
+            <div
+              class="h-8 w-8 rounded-full bg-white text-gray-900 flex items-center justify-center hover:text-yellow-500 duration-300"
+            >
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+
+            <div
+              class="h-8 w-8 rounded-full bg-white text-gray-900 flex items-center justify-center hover:text-yellow-500 duration-300"
+            >
+              <i class="fa-brands fa-pinterest"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Opening Hours -->
+        <div>
+          <h2 class="font-[dans] text-3xl md:text-[35px] mb-6">
+            Opening Hours
+          </h2>
+
+          <p class="mb-2">Everyday</p>
+          <p>10.00 Am - 10.00 Pm</p>
+        </div>
+      </div>
+
+      <!-- Bottom -->
+      <div class="text-center mt-12 text-gray-400 text-sm md:text-base">
+        <p>© 2025 All Rights Reserved By Free Html Templates</p>
+        <p class="mt-2">Distributed By ThemeWagon</p>
+      </div>
+    </footer>
+  </body>
+</html>
